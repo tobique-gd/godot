@@ -1274,10 +1274,11 @@ bool Environment::_set(const StringName &p_name, const Variant &p_value) {
 		Vector3 euler = p_value.operator Basis().get_euler();
 		set_sky_rotation(euler);
 		return true;
-	} else if (p_name.operator String().begins_with("sdfgi")) {
-		StringName new_name = p_name.operator String().replace_first("sdfgi", "dynamic_gi");
+	} else if (String(p_name).begins_with("sdfgi")) {
+		StringName new_name = String(p_name).replace_first("sdfgi", "dynamic_gi");
 		set(new_name, p_value);
 		return true;
+
 	} else {
 		return false;
 	}

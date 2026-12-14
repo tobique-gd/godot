@@ -3,6 +3,7 @@
 #version 450
 
 #VERSION_DEFINES
+#define USE_OCTMAP_ARRAY
 
 #include "../oct_inc.glsl"
 

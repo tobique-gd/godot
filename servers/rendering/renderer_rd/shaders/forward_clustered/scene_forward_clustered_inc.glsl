@@ -514,11 +514,11 @@ vec2 prefiltered_dfg(float lod, float NoV) {
 // https://google.github.io/filament/Filament.html#listing_energycompensationimpl
 vec3 get_energy_compensation(vec3 f0, float env) {
 	return 1.0 + f0 * (1.0 / env - 1.0);
-}
+}/*  */
 
 #ifdef TEXTURE_STREAMING
 // Texture streaming material feedback buffer access
-layout(set = 1, binding = 38, std430) buffer restrict MaterialFeedbackBuffer {
+layout(set = 1, binding = 40, std430) buffer restrict MaterialFeedbackBuffer {
 	uint data[];
 }
 material_feedback;
